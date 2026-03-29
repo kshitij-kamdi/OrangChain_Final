@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Landing from './pages/Landing'
 import FarmerDashboard from './pages/FarmerDashboard'
 import BuyerDashboard from './pages/BuyerDashboard'
@@ -17,6 +17,16 @@ import { Search, Bell, User, LogOut } from 'lucide-react'
 function App() {
   const [activeTab, setActiveTab] = useState('landing')
   const { user, logout, isAuthenticated } = useAuth()
+
+  useEffect(() => {
+    if (isAuthenticated && user?.role) {
+      if (activeTab === 'landing' || activeTab === 'auth') {
+        if (user.role === 'buyer') setActiveTab('buyer')
+        else if (user.role === 'trader') setActiveTab('trader')
+        else setActiveTab('farmer')
+      }
+    }
+  }, [isAuthenticated, user, activeTab])
 
   const handleLaunch = () => setActiveTab('auth')
 
