@@ -1,0 +1,21 @@
+trader_id,name,mobile,city,market,offer_buy_price,selling_price,demand_quantity,total_quantity_bought,total_spent
+T1,FreshKart,9834183782,Mumbai,Mumbai Fruit Market APMC,28,32,701,7575,212100
+T2,Sharma Fruits,9890353209,Solapur,Solapur APMC,26,32,984,9779,254254
+T3,Agarwal Traders,9052676959,Solapur,Solapur APMC,21,27,842,6919,145299
+T4,Agarwal Traders,9105072942,Amravati,Amravati APMC,18,21,884,8271,148878
+T5,Agarwal Traders,9038180695,Sangli,Sangli APMC,18,23,171,6979,125622
+T6,Sharma Fruits,9302787891,Aurangabad,Chhatrapati Sambhajinagar APMC,25,30,677,1176,29400
+T7,Sharma Fruits,9682738870,Sangli,Sangli APMC,20,23,581,2980,59600
+T8,Agarwal Traders,9815466231,Pune,Pune APMC,25,30,769,4829,120725
+T9,GreenBasket,9280021481,Aurangabad,Chhatrapati Sambhajinagar APMC,28,33,542,7079,198212
+T10,Sharma Fruits,9542465869,Solapur,Solapur APMC,26,31,732,3245,84370
+T11,FreshKart,9297480883,Nagpur,Nagpur APMC,26,32,261,6475,168350
+T12,FreshKart,9665764366,Ahmednagar,Ahmednagar APMC,27,29,853,1484,40068
+T13,OrangeHub,9407208506,Mumbai,Mumbai Fruit Market APMC,23,26,158,5710,131330
+T14,OrangeHub,9302733532,Solapur,Solapur APMC,29,35,985,9768,283272
+T15,Sharma Fruits,9660735253,Sangli,Sangli APMC,27,30,849,5008,135216
+T16,Agarwal Traders,9936805732,Nagpur,Nagpur APMC,30,35,475,8825,264750
+T17,OrangeHub,9448911843,Sangli,Sangli APMC,21,24,927,7516,157836
+T18,GreenBasket,9702501450,Pune,Pune APMC,30,34,501,9747,292410
+T19,OrangeHub,9009290492,Jalgaon,Jalgaon APMC,22,27,490,9323,205106
+T20,GreenBasket,9738774637,Pune,Pune APMC,28,31,734,8584,240352
